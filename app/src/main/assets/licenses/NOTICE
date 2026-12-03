@@ -1,0 +1,13 @@
+einkboard
+Copyright 2026 einkboard contributors.
+
+The Korean composition core and its upstream test are from YEONFEEL Keyboard
+by YEONFEEL96 and contributors, licensed under the Apache License, Version 2.0.
+Revision: 0ca6320df29d5bada2a3c29b7271046e66fe6710
+https://github.com/YEONFEEL96/yeonfeel-keyboard
+The three Kotlin core files and HangulComposerTest.kt are unmodified.
+Original license and upstream notices: app/src/main/assets/licenses/yeonfeel/.
+
+The APK uses the Kotlin standard library by JetBrains and contributors
+(Apache License 2.0). JetBrains annotations are an Apache-2.0 dependency.
+The original launcher icon in this release is licensed with the einkboard code.

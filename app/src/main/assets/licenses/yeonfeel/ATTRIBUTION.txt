@@ -1,0 +1,6 @@
+YEONFEEL Keyboard (연필키보드), YEONFEEL96 and contributors.
+https://github.com/YEONFEEL96/yeonfeel-keyboard/tree/0ca6320df29d5bada2a3c29b7271046e66fe6710
+Apache License, Version 2.0. See LICENSE and original THIRD_PARTY_NOTICES.md here.
+Unmodified production files: HangulComposer.kt, HangulTables.kt, KoreanComposer.kt.
+Unmodified host test: HangulComposerTest.kt (not shipped in the APK).
+The keyboard UI, language mapping and Android input bridge in dev.poke2.ime are separate project code.
